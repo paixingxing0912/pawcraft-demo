@@ -1,0 +1,7 @@
+:HL["/pawcraft-demo/_next/static/chunks/1ir2sets7cvat.css","style"]
+:HL["/pawcraft-demo/_next/static/chunks/14w3ajfchcm7s.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"about","h":96,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"zh","s":[]},"h":96,"c":"$Q2"}]]
+0:{"b":"OQDTiiE0J8QG0q6HGBNt0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

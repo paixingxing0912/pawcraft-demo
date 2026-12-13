@@ -1,0 +1,4 @@
+:HL["/pawcraft-demo/_next/static/chunks/1ir2sets7cvat.css","style"]
+:HC["/",""]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"OQDTiiE0J8QG0q6HGBNt0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef3f8"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="650" cy="110" r="140" fill="#2b5876" opacity="0.12"/>
+  <circle cx="130" cy="490" r="110" fill="#2b5876" opacity="0.1"/>
+  <rect x="240" y="130" width="320" height="250" rx="36" fill="#ffffff" stroke="#2b5876" stroke-width="3" opacity="0.96"/>
+  <g transform="translate(340, 195)" fill="none" stroke="#2b5876" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="40" cy="40" r="18"/><circle cx="80" cy="40" r="18"/><path d="M40 58 V95 M80 58 V95 M40 76 H80"/>
+  </g>
+  <text x="400" y="452" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" fill="#1f2937">AirMesh No-Pull Harness</text>
+  <text x="400" y="490" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="500" fill="#6b7280">Breathable Reflective Outdoor Set</text>
+</svg>
